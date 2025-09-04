@@ -1,5 +1,5 @@
-# IFARA LEO VINCENT 
-# 23/CSC/126
+# IGBO PAUL ISAAC
+# 23/CSC/127
 # CSC 282
 # Registration system
 
@@ -11,13 +11,13 @@
 1. **Clone the repository**:
    ```bash
    git clone <repository-url>
-   cd leo_system
+   cd paul_system
    ```
 
 2. **Create a MySQL database**:
-   Create a database named `leo-system` and a table named `leo_records` with the following structure:
+   Create a database named `paul_system` and a table named `paul_records` with the following structure:
    ```sql
-   CREATE TABLE leo_records (
+   CREATE TABLE paul_records (
        id INT AUTO_INCREMENT PRIMARY KEY,
        full_name VARCHAR(100) NOT NULL,
        email VARCHAR(100) NOT NULL,
